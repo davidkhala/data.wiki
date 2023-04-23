@@ -1,0 +1,1 @@
+- [syntax for Oracle, Teradata, Informatica, Tableu](https://forgetcode.com/Teradata/3019/Macro)
