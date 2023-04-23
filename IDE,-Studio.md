@@ -1,0 +1,3 @@
+- [DBeaver](https://dbeaver.com/)
+  - most popular database extensions for Eclipse
+- JetBrain DataGrip
