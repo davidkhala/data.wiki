@@ -1,3 +1,5 @@
 - [DBeaver](https://dbeaver.com/)
   - most popular database extensions for Eclipse
 - JetBrain DataGrip
+- [DbVisualizer](https://www.dbvis.com/)
+  - write SQL to query and visualize your data
