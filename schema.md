@@ -8,5 +8,6 @@ In the world of data in general, schema is the definition of the data.
 
 ## Data definition
 https://schema.org/
+- A universal naming standard of objects' fields/members/properties
 
 https://json-schema.org/
