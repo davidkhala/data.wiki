@@ -5,3 +5,8 @@ In the world of data in general, schema is the definition of the data.
 - If we store the data in a table then the schema is the structure of the table (columns, data types, indexes etc).
 - For events or API return results, schema speaks about fields and types.
 - For files, schema is about headers, delimiters.
+
+## Data definition
+https://schema.org/
+
+https://json-schema.org/
