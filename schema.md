@@ -12,3 +12,6 @@ https://schema.org/
 - issues are tracked [on GitHub](http://github.com/schemaorg/schemaorg/issues).
 
 https://json-schema.org/
+-  [《Understanding JSON Schema》中文译本](https://json-schema.apifox.cn/) 
+
+
