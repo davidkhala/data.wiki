@@ -1,9 +1,9 @@
+[Data model tools](https://github.com/davidkhala/data/blob/main/model/vendors.md)
 # Desktop App
 - [DBeaver](https://dbeaver.com/)
   - most popular database extensions for Eclipse
 - JetBrain DataGrip
-- [DbVisualizer](https://www.dbvis.com/)
-  - write SQL to query and visualize your data
+
 # Web
 ## Opensource
 - [QueryBook](https://www.querybook.org/)
@@ -17,6 +17,5 @@
 - https://skyvia.com/
 - [sql query builder](https://sourceforge.net/projects/sqlquerybuilder/)
   - localhost web
-- [mysql_generator](https://www.fpmgonline.com/mysql_generator.php)
-  - too much ADs
+
 
