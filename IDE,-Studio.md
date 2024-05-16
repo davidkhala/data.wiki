@@ -3,6 +3,7 @@
 - [DBeaver](https://dbeaver.com/)
   - most popular database extensions for Eclipse
 - JetBrain DataGrip
+  - In [code-dev-collection](https://github.com/davidkhala/code-dev-collection/blob/main/jetbrain/data-grip.md)
 
 # Web
 ## Opensource
