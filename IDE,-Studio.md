@@ -4,7 +4,8 @@
   - most popular database extensions for Eclipse
 - JetBrain DataGrip
   - In [code-dev-collection](https://github.com/davidkhala/code-dev-collection/blob/main/jetbrain/data-grip.md)
-
+- https://www.devart.com/
+  - dbForge Studio
 # Web
 ## Opensource
 - [QueryBook](https://www.querybook.org/)
