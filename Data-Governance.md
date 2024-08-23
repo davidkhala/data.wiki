@@ -11,13 +11,14 @@ related to below problems and solutions
 - How does one dataset relate to another?
 - Who is using the data and who is the owner?
 - Who and what processes are transforming the data?
-### Making data useful:
+### Making data useful
 - **self-service**: Data producers don't have an efficient way to put forward their data for consumers. 
   - If there's no self-service, consumers may overwhelm producers. Several data engineers can't manually provide data to thousands of data analysts.
 - Valuable time is lost if data consumers have to find out how to request data access, request it, wait without a defined response time, escalate, and wait again.
 
 # Data lineage 
 Data lineage is an essential part of data governance
+- https://github.com/davidkhala/data/tree/main/lineage
 
 # [DAMA-DMBOK](http://dmbok.dama.org.cn/wk/index.php/DMBOK)
 
