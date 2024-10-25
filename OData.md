@@ -5,5 +5,6 @@ Simplify the querying and sharing of data across disparate applications and mult
 - Shared in format of URL
 
 ## Vendor
-- OData Service for SQL Azure
+- Expose OData Service from Azure SQL
   - release note: https://www.odata.org/blog/got-sql-azure-then-youve-got-odata/
+- Azure data factory supports OData connector
