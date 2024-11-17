@@ -6,3 +6,6 @@ Welcome to the data wiki!
 > 平均每人每秒新增数据量1.7MB。来自商业智能公司Domo研究
 
 [Data Engineering Wiki](https://dataengineering.wiki)
+
+[Design Patterns](https://github.com/davidkhala/data/wiki/Design-patterns)
+- 
