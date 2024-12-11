@@ -9,3 +9,4 @@ Interactive workloads include
 - [Databricks Notebook](https://github.com/davidkhala/databricks-common/wiki/notebook)
 - R Markdown
 
+# [BI](https://github.com/davidkhala/BI-collection)
