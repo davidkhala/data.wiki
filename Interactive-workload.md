@@ -1,4 +1,4 @@
 Interactive workloads include 
-- **Notebook**: Ad-hoc queries from users using Jupyter Notebooks
+- **Notebook**: Web-based environment that allows users to write code, run it, visualize data, and document their workflows in a single interface
 - Reports and dashboards using BI tools like Tableau and Qlik
 
