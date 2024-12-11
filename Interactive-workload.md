@@ -3,6 +3,9 @@ Interactive workloads include
 - Reports and dashboards using BI tools like Tableau and Qlik
 
 # Notebook
-- [jupyter](https://github.com/davidkhala/data/blob/main/notebook/jupyter.md)
+- [Jupyter Notebook](https://github.com/davidkhala/data/blob/main/notebook/jupyter.md)
 - [Apache zeppelin](https://github.com/davidkhala/data/blob/main/notebook/zeppelin.md)
-- [Google Colab]()
+- [Google Colab](https://github.com/davidkhala/google/tree/main/colab)
+- [Databricks Notebook](https://github.com/davidkhala/databricks-common/wiki/notebook)
+- R Markdown
+
