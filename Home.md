@@ -12,4 +12,3 @@ Welcome to the data wiki!
 [Data Engineering Wiki](https://dataengineering.wiki)
 
 [Design Patterns](https://github.com/davidkhala/data/wiki/Design-patterns)
-- 
