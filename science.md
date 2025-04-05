@@ -6,3 +6,6 @@
 
 [notebook](https://github.com/davidkhala/data/tree/main/notebook)
 [AI](https://github.com/davidkhala/AI)
+
+# Data Ninja
+Used to describe a data scientist’s skillset, emphasizing speed, precision, and efficiency in problem-solving
