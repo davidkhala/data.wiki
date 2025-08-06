@@ -6,5 +6,5 @@
 
 <img width="1012" height="568" alt="image" src="https://github.com/user-attachments/assets/52879c6f-a092-42b0-b670-a094f28a4ee4" />
 
-[Lakehouse in Spark world](https://github.com/davidkhala/spark/wiki/Data-Lakehouse)
+[Lakehouse](https://github.com/davidkhala/data/wiki/Data-Lakehouse)
 
