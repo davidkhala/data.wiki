@@ -16,3 +16,9 @@ Lakehouse data is organized in a *schema-on-read format*
 
 ## Lakehouse federation
 - [definition in Azure](https://learn.microsoft.com/en-us/azure/databricks/query-federation/)
+
+### Catalog federation
+- Queries directly access the foreign table in object storage.
+- Catalog federation is available for platforms that support direct access to their catalog and storage services.
+- The query is only run on Databricks compute
+  - catalog federation is more cost-effective and performance-optimized than query federation.
