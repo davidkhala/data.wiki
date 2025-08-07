@@ -22,3 +22,10 @@ Lakehouse data is organized in a *schema-on-read format*
 - Catalog federation is available for platforms that support direct access to their catalog and storage services.
 - The query is only run on Databricks compute
   - catalog federation is more cost-effective and performance-optimized than query federation.
+- usecases:
+  - migrate to Unity Catalog: need to incrementally phase in data managed from a foreign catalog.
+  - a long-term co-exist hybrid model
+### Query federation
+Unity Catalog queries are pushed down to the foreign database using JDBC. 
+- The query is run both in Databricks and using remote compute.
+- Use case: ad hoc reporting or proof-of-concept access to operational data stored in external databases.
