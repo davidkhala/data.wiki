@@ -14,18 +14,5 @@ Lakehouse data is organized in a *schema-on-read format*
 - Why not directly load? This is anti-pattern against data lake
 - This feature gap in Lakehouse introduce market for Fivetran, Azure Data Factory and other ingestion only solution
 
-## Lakehouse federation
-- [definition in Azure](https://learn.microsoft.com/en-us/azure/databricks/query-federation/)
-
-### Catalog federation
-- Queries directly access the foreign table in object storage.
-- Catalog federation is available for platforms that support direct access to their catalog and storage services.
-- The query is only run on Databricks compute
-  - catalog federation is more cost-effective and performance-optimized than query federation.
-- usecases:
-  - migrate to Unity Catalog: need to incrementally phase in data managed from a foreign catalog.
-  - a long-term co-exist hybrid model
-### Query federation
-Unity Catalog queries are pushed down to the foreign database using JDBC. 
-- The query is run both in Databricks and using remote compute.
-- Use case: ad hoc reporting or proof-of-concept access to operational data stored in external databases.
+# Ref
+- Databricks [Lakehouse federation](https://github.com/davidkhala/databricks-common/wiki/lakehouse-federation)
