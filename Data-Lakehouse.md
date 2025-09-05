@@ -1,9 +1,9 @@
-# [Lakehouse](https://www.databricks.com/glossary/data-lakehouse)
+# Lakehouse
 A data management architecture
 - A unified architecture that combines data lakes and data warehouses.
 - support ACID transactions on data lake
 - enables business intelligence (BI) and machine learning (ML) on all data.
-- Introduced by Databricks
+- [Introduced by Databricks](https://www.databricks.com/glossary/data-lakehouse)
 
 Lakehouse data is organized in a *schema-on-read format*
 - > Define the schema as needed rather than having a predefined schema
