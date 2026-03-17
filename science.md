@@ -9,3 +9,7 @@
 
 # Data Ninja
 Used to describe a data scientist’s skillset, emphasizing speed, precision, and efficiency in problem-solving
+
+# Data scientist
+Data scientists perform advanced analytics to extract value from data
+- Anecdotal evidence suggests that most of the work in a data science project is spent on data wrangling and feature engineering
