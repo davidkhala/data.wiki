@@ -1,6 +1,10 @@
 # Data Prepare
 > Data preparation is the process of taking raw data and turning it into information that is trusted and understandable
-Data preparation is the process of **profiling, cleaning, and transforming** your data
+
+1. understanding how you're going to get and connect to the data
+2. cleaning
+3. transforming
+4. profiling if neccessary
 
 
 
