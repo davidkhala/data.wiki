@@ -9,6 +9,7 @@
 3. transforming
 4. profiling if neccessary
 
+> The process of preparing data and modeling data is an iterative process ---- Microsoft
 
 
 
