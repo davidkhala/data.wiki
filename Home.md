@@ -5,7 +5,7 @@ Welcome to the data wiki!
 
 > 平均每人每秒新增数据量1.7MB。---- 来自商业智能公司Domo研究
 
-> Your data is only as good as your faith in that data. ---- Qlik Talend
+
 
 
 
