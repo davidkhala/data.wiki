@@ -1,3 +1,4 @@
+> Your data is only as good as your faith in that data. ---- Qlik Talend
 # Data Prepare
 > Data preparation is the process of taking raw data and turning it into information that is trusted and understandable
 
