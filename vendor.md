@@ -4,8 +4,8 @@
 Managed open source data services.
 ## Data Stream Service
 Kafka
-- + Kafka Connect
-- + Kafka MirrorMaker
+- Kafka Connect
+- Kafka MirrorMaker
 
 Flink
 ## Data Store Service
